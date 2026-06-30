@@ -1,0 +1,17 @@
+John Smith
+
+Software Engineer
+
+Email: john@gmail.com
+
+Phone: +91 9876543210
+
+Experience: 5 years
+
+Skills:
+Python
+Java
+React
+
+Education:
+B.Tech in Computer Science

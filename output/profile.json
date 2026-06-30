@@ -1,0 +1,95 @@
+{
+    "candidate_id": "1ab084a5-1fb1-43ae-b8d6-4879ca5cca8b",
+    "full_name": "John Smith",
+    "emails": [
+        {
+            "value": "john@gmail.com",
+            "confidence": 1.0,
+            "sources": [
+                "resume",
+                "csv"
+            ]
+        }
+    ],
+    "phones": [
+        {
+            "value": "+919876543210",
+            "confidence": 1.0,
+            "sources": [
+                "resume",
+                "csv"
+            ]
+        }
+    ],
+    "location": {
+        "city": null,
+        "region": null,
+        "country": null
+    },
+    "links": {
+        "linkedin": null,
+        "github": null,
+        "portfolio": null
+    },
+    "headline": "Software Engineer",
+    "years_experience": 5,
+    "skills": [
+        {
+            "name": "Python",
+            "confidence": 0.8,
+            "sources": [
+                "resume"
+            ]
+        },
+        {
+            "name": "Java",
+            "confidence": 0.8,
+            "sources": [
+                "resume"
+            ]
+        },
+        {
+            "name": "React",
+            "confidence": 0.8,
+            "sources": [
+                "resume"
+            ]
+        }
+    ],
+    "experience": [
+        {
+            "company": "Google",
+            "title": "Software Engineer",
+            "start": null,
+            "end": null,
+            "summary": null
+        }
+    ],
+    "education": [
+        {
+            "institution": null,
+            "degree": "B.Tech in Computer Science",
+            "field": null,
+            "end_year": null
+        }
+    ],
+    "provenance": [
+        {
+            "field": "full_name",
+            "source": "resume"
+        },
+        {
+            "field": "emails",
+            "source": "resume,csv"
+        },
+        {
+            "field": "phones",
+            "source": "resume,csv"
+        },
+        {
+            "field": "skills",
+            "source": "resume"
+        }
+    ],
+    "overall_confidence": 0.92
+}
